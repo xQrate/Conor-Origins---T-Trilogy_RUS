@@ -55,13 +55,14 @@ define gui.interface_text_color = '#404040'
 ## Fonts and Font Sizes ########################################################
 
 ## The font used for in-game text.
-define gui.text_font = "DejaVuSans.ttf"
+define gui.text_font = "PTSans-Regular.ttf"           # <-- БЫЛО DejaVuSans.ttf
 
 ## The font used for character names.
-define gui.name_text_font = "EccentricStd.otf"
+define gui.name_text_font = "PTSans-Bold.ttf"         # <-- БЫЛО EccentricStd.otf
 
 ## The font used for out-of-game text.
-define gui.interface_text_font = "EccentricStd.otf"
+define gui.interface_text_font = "PTSans-Regular.ttf" # <-- БЫЛО EccentricStd.otf
+
 
 ## The size of normal dialogue text.
 define gui.text_size = 22
